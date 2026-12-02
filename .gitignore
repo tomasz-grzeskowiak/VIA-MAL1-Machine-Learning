@@ -1,0 +1,17 @@
+# Environments and editors
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.DS_Store
+
+# Course data that must not be published
+01-ev-car-prices/*.xlsx
+01-ev-car-prices/*.pdf
+02-candidate-test-2022-part-1/*.xlsx
+02-candidate-test-2022-part-1/*.png
+05-sentiment-analysis/*.txt
+06-candidate-test-2022-part-2/*.xlsx
+06-candidate-test-2022-part-2/*.png
