@@ -135,6 +135,6 @@ Not included, because the files were provided by the course: the car price data 
 
 ## Author
 
-Tomasz Grześkowiak · [Portfolio](https://tomasz-grzeskowiak.github.io/) · [LinkedIn](https://www.linkedin.com/in/tomasz-grzeskowiak)
+Tomasz Grześkowiak · [Portfolio](https://tomasz-grzeskowiak.github.io/) ([this project in my portfolio](https://tomasz-grzeskowiak.github.io/#/project/ml-coursework)) · [LinkedIn](https://www.linkedin.com/in/tomasz-grzeskowiak)
 
 The assignments were done by me in cooperation with my classmate [Mario Iliescu](https://github.com/MarioIliescu). Assignment descriptions and parts of the starter code come from the course.
